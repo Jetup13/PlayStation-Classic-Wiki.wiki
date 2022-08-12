@@ -62,7 +62,7 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 <summary>Launching Drastic/PPSSPP Standalones in EmulationStation</summary>
 <br>
 
-1. Download [ES Additions from ShreyaRayne](https://discord.com/channels/426431673106694156/565502413327302666/1000439700282150962)
+1. Download [ES Additions from ShreyaRayne](https://drive.google.com/file/d/1wVApfbDx2NftHRkJTgAHsHMq30jqoqSl/view?usp=drivesdk)
 
 2. Copy and overwrite the `project_eris` folder/files from the ES_Additions.7z over to your Project Eris adapter
 
