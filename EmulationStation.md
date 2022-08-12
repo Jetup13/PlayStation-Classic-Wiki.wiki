@@ -78,7 +78,7 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 
 3. Switch `<command>es_launch_ra parallel_n64_libretro.so %ROM%</command>` to one of these choices:
 
-Glupen64 core|Mupen64plus Next|
+[Glupen64 core](https://cdn.discordapp.com/attachments/565502454419030026/761259949790593054/km_glupen64_libretro.zip)|Mupen64plus Next|
 :----|:----|
 `<command>es_launch_ra km_glupen64_n64_libretro.so %ROM%</command>`|`<command>es_launch_ra mupen64plus_next_libretro.so %ROM%</command>`
 
