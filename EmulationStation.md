@@ -29,10 +29,10 @@ Mattel Intellivision| FreeIntv|.bin, .int, .zip, .7z|_**Required:**_ exec.bin, g
 MSX| blueMSX|.cas, .dsk, .mx1, .mx2, .rom|_**Required:**_ [blueMSX](http://bluemsx.msxblue.com/download.html)
 NEC PC Engine/TurboGrafx-16| Beetle PCE Fast|.pce, .zip, .7z|
 NEC PC Engine CD/TurboGrafx CD| Beetle PCE Fast|.chd, .cue, .m3u|_**Required:**_ syscard3.pce _**Optional:**_ gexpress.pce, syscard1.pce, syscard2.pce
-Nintendo 64| Mupen64plus Next|.z64, .n64, .v64, .zip, .7z|
+Nintendo 64| Parallel|.z64, .n64, .v64, .zip, .7z|
 Nintendo DS| Drastic|.nds, .zip, .bin, .7z|
 Nintendo Entertainment System| FCEUmm|.nes, .fds, .zip, .7z|
-Nintendo GameBoy Advance| gpSP, mGBA, VBA Next, VBA-M  Pizza Boy GBA, MyBoy!|.gba, .zip, .7z|_**Optional:**_ gba_bios.bin
+Nintendo GameBoy Advance| mGBA|.gba, .zip, .7z|_**Optional:**_ gba_bios.bin
 Nintendo GameBoy| Gambatte|.gb, .zip, .7z|_**Optional:**_ gb_bios.bin, sgb_bios.bin
 Nintendo GameBoy Color| Gambatte|.gbc, .zip, .7z|_**Optional:**_ gbc_bios.bin, sgb_bios.bin
 Nintendo SNES| Snes9x|.fig, .smc, .sfc, .zip, .7z|
