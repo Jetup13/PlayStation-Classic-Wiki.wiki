@@ -13,4 +13,4 @@ Click the folder icon and locate your `roms\` folder on your usb adapter > Next|
 Click Next on the media setup wizard|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/4skraper.png)|
 Click the `Media` tab and do everything as shown on the image|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/5skraper.png)|
 Click the `Game List` tab and click the arrow in the gamelist type field till its on emulationstation gamelist.xml|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/6skraper.png)|
-(Not recommended) If you faster scraping you can have it set to match by filename only.|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/7skraper.png)|
+(Not recommended) If you want faster scraping you can have it set to match by filename only.|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/7skraper.png)|
