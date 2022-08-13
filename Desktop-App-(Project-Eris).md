@@ -38,6 +38,6 @@ Step|Image
 :---|:---:|
 Place your PS1 .bin/.cue/.iso/.img roms into the transfer folder|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/transfer1.png)
 Click File > Scan `transfer` folder|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/transfer2.png)
-Generate Database > Generate|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/scan3.png)
+Generate Database > Generate|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/addgame5.png)
 
 </details>
