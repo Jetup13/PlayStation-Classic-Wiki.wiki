@@ -56,7 +56,7 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 
 </details>
 
-# Launching DS/PPSSPP/N64/Atari 2600
+# Launching DS/PPSSPP/N64/Atari 2600/Dreamcast/Genesis/Mame
 
 <details>
 <summary>Launching Drastic/PPSSPP Standalones in EmulationStation</summary>
@@ -64,7 +64,9 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 
 1. Download [ES Additions from ShreyaRayne](https://drive.google.com/file/d/1wVApfbDx2NftHRkJTgAHsHMq30jqoqSl/view?usp=drivesdk)
 
-2. Copy and overwrite the `project_eris` folder/files from the ES_Additions.7z over to your Project Eris adapter
+2. Download [PPSSPP](https://classicmodscloud.com/project_eris/mods/1.0.0/ppsspp_1.9.3_SONYPSC-2a76633.mod) and [Drastic](https://classicmodscloud.com/project_eris/mods/1.0.0/drastic_2.5.0.4_SONYPSC-8217665.mod) standalone and place it in the mods folder of your Poject Eris adapter
+
+3. Copy and overwrite the `project_eris` folder/files from the ES_Additions.7z over to your Project Eris adapter
 
 </details>
 
@@ -97,6 +99,26 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 3. Switch `<command>es_launch_ra stella_libretro.so %ROM%</command>` to `<command>es_launch_ra stella2014_libretro.so %ROM%</command>`
 
 4. Save file
+
+</details>
+
+<details>
+<summary>Launching Dreamcast/Genesis</summary>
+<br>
+
+1. Switch out the Dreamcast and Genesis cores with [kmfd's](https://cdn.discordapp.com/attachments/690453269427912716/1009167463931465799/kmcores1.zip) cores to fix some issues.
+
+2. Rename the cores to `flycast_libretro.so` and `genesis_plus_gx_libretro.so` or edit the `es_systems.cfg` to reflect the change
+
+</details>
+
+<details>
+<summary>Launching MAME</summary>
+<br>
+
+1. Create a folder called `Mame` in the roms folder
+
+2. Use a MAME 2003-Plus or MAME 0.78 romset. Libretro info [here](https://docs.libretro.com/guides/arcade-getting-started/#step-2-use-the-correct-version-romsets-for-that-emulator)
 
 </details>
 
