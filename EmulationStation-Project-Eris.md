@@ -4,6 +4,20 @@
 <summary>Default Emulator Dropdown</summary>
 <br>
 
+* RetroArch bios go in the `project_eris\opt\retroarch\system\` folder
+* Some bios require extra folders:
+
+System/Core|Folder Name
+:----------|:----------
+BlueMSX|`Databases\` & `Machines\`
+Final Burn Neo (Arcade)|`fbneo\`
+Flycast|`dc\`
+Fuse (Sinclair ZX 81)|`fuse\`|
+Mame 2003|`mame2003-plus\samples\`|
+Neko Project II/Kai (NEC PC-98)|`np2kai\`
+NeoCD (NeoGeoCD)|`neocd\`
+Quasi88 (NEC PC-88)|`quasi88\`
+
 System|Emulator|Rom format|BIOS|
 :-----|:-------|:---------|:---|
 3DO Interactive Multiplayer| Opera|.iso, .chd, .bin/.cue|_**Required:**_ panafz1.bin, panafz10.bin, panafz10-norsa.bin, panafz10e-anvil.bin, panafz10e-anvil-norsa.bin, panafz1j.bin, panafz1j-norsa.bin, goldstar.bin, sanyotry.bin, 3do_arcade_saot.bin
@@ -40,7 +54,7 @@ Nintendo Virtual Boy| Beetle VB|.vb, .vboy, .zip, .7z, .bin|
 ScummVM| ScummVM|.zip, .svm, .7z|
 Sega 32X| PicoDrive|.32x, .7z, .bin, .md, .smd, .zip|
 Sega CD/Mega CD| Genesis Plus GX|.chd, .bin/cue, .iso|_**Required:**_ bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin
-Sega Dreamcast| Flycast|.chd, .bin/.cue, .bin/.gdi, .bin/cdi, zip, .7z|_**Required for Flycast:**_ dc_boot.bin, dc_flash.bin
+Sega Dreamcast| Flycast|.chd, .bin/.cue, .bin/.gdi, .bin/cdi, zip, .7z|_**Required:**_ dc/dc_boot.bin, dc/dc_flash.bin
 Sega Game Gear| Genesis Plus GX|.gg, .zip, .7z|_**Optional:**_ bios.gg
 Sega Genesis/MegaDrive| Genesis Plus GX|.7z, .bin, .gen, .md, .sg, .smd, .zip|_**Optional:**_ bios_MD.bin
 Sega Master System| Genesis Plus GX|.7z, .sms, .zip|_**Optional:**_ bios_E.sms, bios_U.sms, bios_J.sms
@@ -99,6 +113,16 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 3. Switch `<command>es_launch_ra stella_libretro.so %ROM%</command>` to `<command>es_launch_ra stella2014_libretro.so %ROM%</command>`
 
 4. Save file
+
+</details>
+
+<details>
+<summary>Launching Atari 800</summary>
+<br>
+
+1. Make sure to add your atari800 bios before launching the core
+
+2. If you launched the core beforehand then simply delete the file `atari800.cfg` in `project_eris\opt\retroarch\config\retroarch\`
 
 </details>
 
