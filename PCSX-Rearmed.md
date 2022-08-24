@@ -1,8 +1,8 @@
 # PCSX-Rearmed Fixes
 
 * If having graphical issues make sure to turn off `enhanced resolution` or use the pcsx-rearmed peops or unai plugin cores
-* If the game your having issues with is not on here try changing CPU Clock from the 45 ~ 64 range
-* When changing critical options make sure to close content for the option to take effect
+* When changing critical core options make sure to close content for the option to take effect
+* If the game your having issues with is not on here try changing CPU Clock from the 45 ~ 64 range, disabling Dynarec, or disabling SMC checks 
 
 Game|Fix|Notes
 :---|:--|:----|
