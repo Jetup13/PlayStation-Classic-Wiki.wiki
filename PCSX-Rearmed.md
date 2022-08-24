@@ -1,6 +1,7 @@
 # PCSX-Rearmed Fixes
 
-* If having graphical issues make sure to turn off `enhanced resolution` or use the pcsx-rearmed peops or unai plugin cores
+* Try an [updated build](https://github.com/christianhaitian/retroarch-cores/raw/master/arm7hf/pcsx_rearmed_libretro.so.zip) of pcsx-rearmed first if having issues
+* If having graphical issues make sure to turn off `enhanced resolution` or use the [pcsx-rearmed peops](https://github.com/christianhaitian/retroarch-cores/raw/master/arm7hf/pcsx_rearmed_peops_libretro.so.zip) or unai plugin cores
 * When changing critical core options make sure to close content for the option to take effect
 * If the game your having issues with is not on here try changing CPU Clock from the 45 ~ 64 range, disabling Dynarec, or disabling SMC checks 
 
