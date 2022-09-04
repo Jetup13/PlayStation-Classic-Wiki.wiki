@@ -57,7 +57,7 @@ Step 8|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/
 # How to add PSX games (Transfer Folder)
 
 * Place your PSX games into the `transfer\` folder
-* They must be in `.bin/.cue`, `.img`, or `.iso` format
+* They must be in `.bin/.cue`, `.pbp`, `.img`, or `.iso` format
 * No sub folders
 
 # Project Eris Desktop App
