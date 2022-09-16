@@ -1,4 +1,4 @@
-# Install
+# Project Eris Install
 
 Requirements|Notes
 :-----------|:----|
@@ -54,11 +54,52 @@ Step 8|![](https://github.com/Jetup13/PlayStation-Classic-Wiki/blob/main/Images/
 * OTG cables can't be used until after Project Eris installs
 * Not every USB Flashdrive or Micro SD Adapter works. This is due to the front ports only providing around 100mA. If the USB or Micro SD doesn't work try with another. Micro SD Adapter seem to require less among the two.
 
-# How to add PSX games (Transfer Folder)
+# Project Eris Boot Menu
 
-* Place your PSX games into the `transfer\` folder
-* They must be in `.bin/.cue`, `.pbp`, `.img`, or `.iso` format
-* No sub folders
+### Settings
+
+* Press `L1` in the Boot Menu to enter Project Eris Settings menu
+
+<details>
+<summary>Settings Dropdown</summary>
+<br>
+
+Options|Information
+:------|:----------
+Enable Logging|Enables log files in `logs\`
+Clear Logs on Boot|
+Force System Redump|Forces backup process
+Link Internal & USB Games|Shows both Internal & External Games in the Stock UI
+Display Games in Alphabetical Order|
+Launch Games in RA from Stock UI|
+Generate RA Playlist for Internal Games|
+Generate RA Playlist for USB Games|
+Network Support|Enables WiFi
+Bluetooth Support|
+Display RA Loading Screen|Launching Stock UI w/RA shows a loading screen
+Display Project Eris Splay Screen|
+Interrupt Sony Boot Animation|
+Disable Health Warning|
+Display App Launchers in Carousel|
+Selected Theme|
+Custom Theme Music|
+Load Random Theme|
+Boot Menu Music|
+Enable Write Access to GAADATA|
+
+</details>
+
+### Network Manager
+
+* Must enable `Network Support` in the `Settings` menu
+* `Cannot connect to wpa supplicant` error: Create a `ssid.cfg` file with the first line as you `ssid`. Second line as the `password`. Place file in `project_eris\etc\project_eris\CFG\`
+* Confirm WiFi is working by opening `RetroArch` > `Information` > `Network Information`
+
+> Example:
+```
+MicrowaveToasterSSID
+MicrowavedBananasPassword
+```
 
 # Project Eris Desktop App
 
@@ -110,3 +151,9 @@ Generate Database > Generate|![](https://github.com/Jetup13/PlayStation-Classic-
 
 * If you get `Unhandled exception...` error use Compcoms Experimental build.
 * [Download](https://cdn.discordapp.com/attachments/565502454419030026/734203439042527242/projectErisUI_experimental_test.zip) > Replace exe
+
+# How to add PSX games (Transfer Folder)
+
+* Place your PSX games into the `transfer\` folder
+* They must be in `.bin/.cue`, `.pbp`, `.img`, or `.iso` format
+* No sub folders
