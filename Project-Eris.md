@@ -103,6 +103,8 @@ MicrowavedBananasPassword
 
 # Project Eris Desktop App
 
+* [Download](https://modmyclassic.com/?download=1&kccpid=5532&kcccount=https://classicmodscloud.com/project_eris/ProjectErisDesktopUI1.0.0.zip)
+
 ### How to add PS1 games
 
 <details>
