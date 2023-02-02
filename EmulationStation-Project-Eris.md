@@ -76,7 +76,7 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 <summary>Launching Drastic/PPSSPP Standalones in EmulationStation</summary>
 <br>
 
-1. Download [ES Additions from ShreyaRayne](https://drive.google.com/file/d/1wVApfbDx2NftHRkJTgAHsHMq30jqoqSl/view?usp=drivesdk)
+1. Download [ES Additions from ShreyaRayne](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/ES_Additions.zip)
 
 2. Download [PPSSPP](https://classicmodscloud.com/project_eris/mods/1.0.0/ppsspp_1.9.3_SONYPSC-2a76633.mod) and [Drastic](https://classicmodscloud.com/project_eris/mods/1.0.0/drastic_2.5.0.4_SONYPSC-8217665.mod) standalone and place it in the mods folder of your Poject Eris adapter
 
@@ -94,7 +94,7 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 
 3. Switch `<command>es_launch_ra parallel_n64_libretro.so %ROM%</command>` to one of these choices:
 
-[Glupen64 core](https://cdn.discordapp.com/attachments/565502454419030026/761259949790593054/km_glupen64_libretro.zip)|Mupen64plus Next|
+[Glupen64 core](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/km_glupen64_libretro.zip)|Mupen64plus Next|
 :----|:----|
 `<command>es_launch_ra km_glupen64_libretro.so %ROM%</command>`|`<command>es_launch_ra mupen64plus_next_libretro.so %ROM%</command>`
 
