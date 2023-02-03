@@ -92,7 +92,7 @@ Enable Write Access to GAADATA|
 ### Network Manager
 
 * Must enable `Network Support` in the `Settings` menu
-* `Cannot connect to wpa supplicant` error: Create a `ssid.cfg` file with the first line as you `ssid`. Second line as the `password`. Place file in `project_eris\etc\project_eris\CFG\`
+* `Cannot connect to wpa supplicant` error: Create a `ssid.cfg` file with the first line with your WiFi's `ssid`. Second line as the `password`. Place file in `project_eris\etc\project_eris\CFG\`
 * Confirm WiFi is working by opening `RetroArch` > `Information` > `Network Information`
 
 > Example:
