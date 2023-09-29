@@ -130,9 +130,9 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 <summary>Launching Dreamcast/Genesis</summary>
 <br>
 
-1. Switch out the Dreamcast and Genesis cores with [kmfd's](https://cdn.discordapp.com/attachments/690453269427912716/1009167463931465799/kmcores1.zip) cores to fix some issues.
+1. Switch out the Dreamcast and Genesis cores with [kmfd's Flycast core](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/km_flycast_xtreme_libretro.zip) & an [updated build of Genesis Plus GX](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/genesis_plus_gx_libretro.so) cores to fix launching issues.
 
-2. Rename the cores to `flycast_libretro.so` and `genesis_plus_gx_libretro.so` or edit the `es_systems.cfg` to reflect the change
+2. Rename the Flycast core to `flycast_libretro.so` or edit the `es_systems.cfg` to reflect the change
 
 </details>
 
