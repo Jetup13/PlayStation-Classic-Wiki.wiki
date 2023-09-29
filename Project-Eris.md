@@ -152,7 +152,7 @@ Generate Database > Generate|![](https://github.com/Jetup13/PlayStation-Classic-
 ### Errors
 
 * If you get `Unhandled exception...` error use Compcoms Experimental build.
-* [Download](https://cdn.discordapp.com/attachments/565502454419030026/734203439042527242/projectErisUI_experimental_test.zip) > Replace exe
+* [Download](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/projectErisUI_experimental_test.zip) > Replace exe
 
 # How to add PSX games (Transfer Folder)
 
