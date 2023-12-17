@@ -51,5 +51,8 @@ touch /usr/bin/arm-linux-gnueabihf-g++
 * [Image](https://forum.odroid.com/viewtopic.php?p=306185#p306185)
 * Has arm32 chroot
 * glibc version 2.28 (May cause issues)
-
 * Simply start the arm32 chroot and start build. 
+* Username/password
+```
+dev/dev
+```
