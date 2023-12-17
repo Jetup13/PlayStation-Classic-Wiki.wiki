@@ -36,12 +36,6 @@ docker start -i CONTAINER_ID_OR_NAME_HERE
 . classic_set_env_psc_6
 ```
 
-Can also try using:
-
-```
-touch /usr/bin/arm-linux-gnueabihf-g++
-```
-
 # Virtual Box
 
 * Needs Oracle VM VirtualBox
