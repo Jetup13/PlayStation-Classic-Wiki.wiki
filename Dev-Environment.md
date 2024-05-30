@@ -27,7 +27,6 @@ docker run -it modmyclassicdocker/mmc-crosscompiler
 
 ```
 docker start -i CONTAINER_ID_OR_NAME_HERE
-
 ```
 
 * While image is running how to switch build environment to PlayStation Classic (armhf)
