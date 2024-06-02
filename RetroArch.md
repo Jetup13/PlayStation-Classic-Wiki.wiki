@@ -5,6 +5,7 @@ Core|Note
 [All Cores](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/allcores.zip)|
 [Arduous](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/arduous_libretro.so)|
 [Cannonball](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/cannonball_libretro.so)|
+[emuscv](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/emuscv_libretro.so)|
 [FBNeo](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/fbneo_libretro.so)|
 [Flycast](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/flycast_libretro.so)|
 [Genesis Plus GX](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/genesis_plus_gx_libretro.so)
