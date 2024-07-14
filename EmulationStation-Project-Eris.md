@@ -1,9 +1,5 @@
 # Emulators
 
-<details>
-<summary>Default Emulator Dropdown</summary>
-<br>
-
 * RetroArch bios go in the `project_eris\opt\retroarch\system\` folder
 * Some bios require extra folders:
 
@@ -67,8 +63,6 @@ SNK Neo Geo CD| Final Burn Alpha 2012|.chd, zip, .7z|_**Required:**_ neocd_f.rom
 SNK Neo Geo Pocket| Beetle NeoPop|.ngp, .zip, .7z|
 Sony PlayStation| PCSX-ReArmed|.chd, .pbp, .bin/.cue, .m3u, .cbn, .img, .iso, .mdf|_**Required:**_ scph5000.bin, scph5001.bin, scph5002.bin, psxonpsp660.bin
 Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
-
-</details>
 
 # Launching DS/PPSSPP/N64/Atari 2600/Dreamcast/Genesis/Mame
 
