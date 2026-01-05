@@ -2,11 +2,13 @@
 
 Repo|
 :---|
-[christianhaitian\arm7hf](https://github.com/christianhaitian/retroarch-cores/tree/master/arm7hf)|
+[christianhaitian/arm7hf](https://github.com/christianhaitian/retroarch-cores/tree/master/arm7hf)|
 [ModMyClassic](https://modmyclassic.com/sony-playstation-classic-retroarch-cores/)|
 [zoltanvb\armv7-hf-neon](https://github.com/zoltanvb/zoltanvb.github.io/tree/master/armv7-hf-neon)|
 
-# christianhaitian\arm7hf
+# christianhaitian/arm7hf
+
+* christianhaitian arm7hf built RetroArch cores
 
 Core|Commit
 :----|:----
@@ -48,7 +50,7 @@ Core|Commit
 
 # Cores
 
-* Jetup13's armhf cores
+* Jetup13's armhf RetroArch cores
 
 Core|Commit
 :---|:---
