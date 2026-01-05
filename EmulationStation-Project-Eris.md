@@ -64,7 +64,7 @@ SNK Neo Geo Pocket| Beetle NeoPop|.ngp, .zip, .7z|
 Sony PlayStation| PCSX-ReArmed|.chd, .pbp, .bin/.cue, .m3u, .cbn, .img, .iso, .mdf|_**Required:**_ scph5000.bin, scph5001.bin, scph5002.bin, psxonpsp660.bin
 Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 
-# Launching DS/PPSSPP/N64/Atari 2600/Dreamcast/Genesis/Mame
+# Launching Drastic/PPSSPP Standalone
 
 <details>
 <summary>Launching Drastic/PPSSPP Standalones in EmulationStation</summary>
@@ -77,6 +77,8 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 3. Copy and overwrite the `project_eris` folder/files from the ES_Additions.7z over to your Project Eris adapter
 
 </details>
+
+# Launching N64
 
 <details>
 <summary>Launching N64</summary>
@@ -96,6 +98,8 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 
 </details>
 
+# Launching Atari 2600
+
 <details>
 <summary>Launching Atari 2600</summary>
 <br>
@@ -110,6 +114,8 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 
 </details>
 
+# Launching Atari 800
+
 <details>
 <summary>Launching Atari 800</summary>
 <br>
@@ -120,15 +126,30 @@ Sony PlayStation Portable| PPSSPP|.iso, .cso, .pbp|
 
 </details>
 
+
+# Launching Dreamcast
+
 <details>
 <summary>Launching Dreamcast/Genesis</summary>
 <br>
 
-1. Switch out the Dreamcast and Genesis cores with [kmfd's Flycast core](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/km_flycast_xtreme_libretro.zip) & an [updated build of Genesis Plus GX](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/genesis_plus_gx_libretro.so) cores to fix launching issues.
+1. Switch out the Dreamcast core with [kmfd's Flycast core](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Files/km_flycast_xtreme_libretro.zip) to fix launching issues.
 
 2. Rename the Flycast core to `flycast_libretro.so` or edit the `es_systems.cfg` to reflect the change
 
 </details>
+
+# Launching Genesis
+
+<details>
+<summary>Launching Genesis</summary>
+<br>
+
+1. Download an [updated build of Genesis Plus GX](https://raw.githubusercontent.com/Jetup13/PlayStation-Classic-Wiki/main/Cores/cores/genesis_plus_gx_libretro.so)
+
+</details>
+
+# Launching Mame
 
 <details>
 <summary>Launching MAME</summary>
